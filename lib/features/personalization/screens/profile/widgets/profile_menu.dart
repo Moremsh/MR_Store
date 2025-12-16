@@ -1,0 +1,32 @@
+import 'package:ecommerce_app/utils/consts/sizes.dart';
+import 'package:flutter/material.dart';
+class KProfileMenu extends StatelessWidget {
+  const KProfileMenu({
+    super.key,
+    required this.onPressed,
+    required this.title,
+    required this.value,
+    required this.icon,
+  });
+
+  final VoidCallback onPressed ;
+  final String title ,value ;
+  final IconData icon ;
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: onPressed ,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: KSizes.spaceBtwItems),
+        child: Row(
+          children: [
+            Expanded(flex: 3, child: Text(title , style: Theme.of(context).textTheme.bodySmall,overflow: TextOverflow.ellipsis,),),
+            Expanded(flex: 5 ,child: Text(value , style: Theme.of(context).textTheme.bodyMedium,overflow: TextOverflow.ellipsis,)),
+            Icon(icon, size: 18,)
+          ],
+        ),
+      ),
+    );
+  }
+}

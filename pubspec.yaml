@@ -1,0 +1,99 @@
+name: ecommerce_app
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  # icons
+  iconsax_flutter: ^1.0.1
+  cupertino_icons: ^1.0.8
+
+  # utility
+  http: ^1.5.0
+  logger: ^2.6.2
+  intl: ^0.20.2
+  url_launcher: ^6.3.2
+  smooth_page_indicator: ^1.2.1
+  flutter_lints: ^6.0.0
+  carousel_slider: ^5.1.1
+  readmore: ^3.0.0
+  flutter_rating_bar: ^4.0.1
+  lottie: ^3.3.2
+  shimmer: ^3.0.0
+  connectivity_plus: ^7.0.0
+
+  # Flutter Native Splash
+  flutter_native_splash: ^2.4.6
+
+  # state management
+  get: ^4.7.2
+  get_storage: ^2.1.1
+
+  # Firebase
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  google_sign_in: ^6.2.1
+  image_picker: ^1.2.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  color_dark: "#272727"
+  image: assets/logos/lightLogo.png
+  image_dark: assets/logos/darkLogo.png
+  web: false
+android 12 :
+  color: "#FFFFFF"
+  color_dark: "#272727"
+  image: assets/logos/lightLogo.png
+  image_dark: assets/logos/darkLogo.png
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/on_boarding_images/
+    - assets/logos/
+    - assets/icons/
+    - assets/images/animations/
+    - assets/icons/categories/
+    - assets/images/banners/
+    - assets/images/brands/
+    - assets/images/products/
+    - assets/images/profile/
+    - assets/icons/payment_methods/
+
+  fonts:
+    - family: 'Poppins'
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 800
+        - asset: assets/fonts/Poppins-ExtraBold.ttf
+          weight: 900
+        - asset: assets/fonts/Poppins-MediumItalic.ttf
+          weight: 500
+          style: italic
