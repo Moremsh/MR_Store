@@ -1,9 +1,12 @@
+import 'dart:io';
+
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:ecommerce_app/data/repositories/auth/auth_repository.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:get/get.dart';
 import 'package:image_picker/image_picker.dart';
+import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../../features/personalization/models/user_model.dart';
 import '../../../utils/exceptions/firebase_auth.dart';
@@ -79,7 +82,19 @@ class UserRepository extends GetxController {
   }
 
   Future<String> uploadImage(String path, XFile image)async{
-    
+    try{
+      final ref = Supabase.instance.client.storage.from('images');
+      await ref.upload(path,image as File);
+      final url = ref.getPublicUrl(path);
+      return url ;
+
+    }on FirebaseAuthException catch (e) {
+      throw KFirebaseAuthException(e.code).message;
+    } on FirebaseException catch (e) {
+      throw KFirebaseException(e.code).message;
+    } catch(error){
+      throw "Something went wrong";
+    }
   }
 
 }

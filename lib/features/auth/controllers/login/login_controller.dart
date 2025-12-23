@@ -66,7 +66,7 @@ class LoginController extends GetxController{
 
       final userCredentials = await AuthRepository.instance.signInWithGoogle();
 
-      await userController.saveUser(userCredentials);
+      await userController.saveUserRecord(userCredentials);
 
       AuthRepository.instance.screenRedirect();
     }catch(e){

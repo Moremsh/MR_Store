@@ -31,6 +31,7 @@ dependencies:
   lottie: ^3.3.2
   shimmer: ^3.0.0
   connectivity_plus: ^7.0.0
+  image_picker: ^1.2.1
 
   # Flutter Native Splash
   flutter_native_splash: ^2.4.6
@@ -39,12 +40,12 @@ dependencies:
   get: ^4.7.2
   get_storage: ^2.1.1
 
-  # Firebase
+  # Firebase & Storage
   firebase_core: ^4.2.1
   firebase_auth: ^6.1.2
   cloud_firestore: ^6.1.0
   google_sign_in: ^6.2.1
-  image_picker: ^1.2.1
+  supabase_flutter: ^2.12.0
 
 
 dev_dependencies:

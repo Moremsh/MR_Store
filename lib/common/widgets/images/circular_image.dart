@@ -32,12 +32,17 @@ class KCircularImage extends StatelessWidget {
         color: backgroundColor ,
         borderRadius: BorderRadius.circular(100),
       ),
-      child: Image(
-        width: width,
-        height: height,
-        image: isNetworkImage ? NetworkImage(image) : AssetImage(image) as ImageProvider,
-        color: overlayColor,
-        fit: fit,
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(180),
+        child: Center(
+          child: Image(
+            width: width,
+            height: height,
+            image: isNetworkImage ? NetworkImage(image) : AssetImage(image) as ImageProvider,
+            color: overlayColor,
+            fit: fit,
+          ),
+        ),
       ),
     );
   }
